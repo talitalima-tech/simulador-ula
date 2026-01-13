@@ -1,0 +1,17 @@
+# Executáveis
+simULA
+*.exe
+*.out
+*.app
+
+# Arquivos de compilação
+*.o
+*.obj
+
+# Arquivos temporários
+*.tmp
+*.log
+
+# Pastas de build
+build/
+bin/
