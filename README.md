@@ -10,7 +10,7 @@ O objetivo do trabalho foi implementar um **simulador da Unidade Lógica e Aritm
 
 Este projeto simula o funcionamento de uma **ULA**, permitindo a execução de operações típicas utilizadas em arquiteturas de computadores, como:
 
-- Operações aritméticas (ex.: soma, subtração)
+- Operações aritméticas (ex: soma, subtração, multiplicação e divisão)
 - Operações lógicas
 - Processamento de entradas e exibição de resultados
 
